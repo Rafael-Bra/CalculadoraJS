@@ -208,21 +208,16 @@ $(document).ready(function () {
     $("#historico-lista").prepend(item);
   }
 
- function alternarSinal(valor) {
+function alternarSinal(valor) {
   if (!valor) return valor;
-
-  let numeros = valor.split(/([\+\-X\/])/);
-  //recebe o ultimo número da expressão
+  let numeros = valor.split(/([\+\-X\/\*\(\)])/);
   let ultimo = numeros.pop();
-
   if (ultimo === "") return valor;
-
   if (ultimo.startsWith("-")) {
     ultimo = ultimo.substring(1);
   } else {
     ultimo = "-" + ultimo;
   }
-  //reinsere o último número alterado na expressão
   numeros.push(ultimo);
   return numeros.join("");
 }

@@ -1,17 +1,19 @@
 .visor-secundario {
-  width: 500px;
+  width: 500px; /* Largura fixa */
   height: 30px;
   text-align: right;
   font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
   font-size: 20px;
   color: #555;
-  overflow: hidden;
   margin-bottom: 5px;
+  overflow-x: auto;  /* Permite rolagem horizontal */
+  white-space: nowrap; /* Impede quebra de linha */
+  overflow-y: hidden; /* Impede a rolagem vertical */
 }
 
 .display {
   border: 2px solid #333;
-  width: 500px;
+  width: 500px;  /* Largura fixa */
   height: 100px;
   margin-bottom: 10px;
   background-color: #fff;
@@ -29,10 +31,14 @@
   font-size: 50px;
   color: #333;
   font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
-  width: 100%;
+  width: 100%; 
+  max-width: 500px; 
   text-align: right;
-  white-space: nowrap;
-  overflow-x: auto;
+  white-space: nowrap;  
+  overflow-x: auto; 
+  padding: 10px;  
+  box-sizing: border-box;  
+  overflow-y: hidden; 
 }
 
 .botoes {
